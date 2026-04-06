@@ -1,0 +1,7 @@
+config ICS_TEST_DRIVER
+    bool "ICS test character driver"
+    default n
+    ---help---
+        Enable a simple test character device driver at /dev/icstest.
+        Reading from this device returns a greeting string.
+        This is for verifying OOT platform driver integration.

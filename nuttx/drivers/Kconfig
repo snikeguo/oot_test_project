@@ -1,0 +1,6 @@
+
+menu "ICS Test Platform Drivers"
+
+source "$BINDIR/drivers/platform/test_driver/Kconfig"
+
+endmenu # ICS Test Platform Drivers

@@ -1,0 +1,6 @@
+config TEST_OUT_OF_TREE_FOR_NUTTX_KERNEL
+    bool "Test out-of-tree configuration for NuttX kernel"
+    default n
+    help
+      This is a test configuration to verify that the out-of-tree configuration
+      for NuttX kernel is working correctly.

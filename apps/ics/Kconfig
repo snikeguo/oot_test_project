@@ -1,0 +1,10 @@
+#
+# For a description of the syntax of this configuration file,
+# see the file kconfig-language.txt in the NuttX tools repository.
+#
+
+menu "ICS Test Applications"
+
+source "$EXTERNAL_APPSDIR/ics/HelloWorld/Kconfig"
+
+endmenu

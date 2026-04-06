@@ -1,0 +1,21 @@
+config ICS_TEST_HELLOWORLD
+	tristate "\"Hello, World!\" OOT test example"
+	default n
+	---help---
+		Enable the out-of-tree \"Hello, World!\" test application.
+
+if ICS_TEST_HELLOWORLD
+
+config ICS_TEST_HELLOWORLD_PROGNAME
+	string "Program name"
+	default "ics_hello"
+
+config ICS_TEST_HELLOWORLD_PRIORITY
+	int "Task priority"
+	default 100
+
+config ICS_TEST_HELLOWORLD_STACKSIZE
+	int "Stack size"
+	default DEFAULT_TASK_STACKSIZE
+
+endif
